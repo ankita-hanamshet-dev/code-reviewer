@@ -5,6 +5,16 @@ a GitHub URL, or scan an entire local project, and four specialist agents —
 bug, security, style, and improvement — review the code in parallel focus areas
 and return a scored, structured report.
 
+## Screenshots
+
+*(Populated with illustrative sample findings for preview purposes — your own
+results will reflect your configured LLM.)*
+
+| | |
+|---|---|
+| ![Single File Review](docs/screenshots/single-file-summary.png) | ![Findings detail](docs/screenshots/single-file-findings.png) |
+| ![Inline annotations](docs/screenshots/single-file-inline.png) | ![Project Folder Scan](docs/screenshots/project-folder-scan.png) |
+
 ## How it works
 
 ```
